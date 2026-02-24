@@ -1,6 +1,6 @@
 # Lista Inteligente
 
-Projeto desenvolvido para praticar JavaScript, manipulação de DOM e localStorage.
+Projeto desenvolvido para praticar JavaScript
 
 ## Tecnologias
 - HTML
@@ -10,5 +10,4 @@ Projeto desenvolvido para praticar JavaScript, manipulação de DOM e localStora
 ## Aprendizados
 - Eventos
 - Arrays
-- localStorage
 - Organização de código
